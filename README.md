@@ -27,102 +27,47 @@ class Pushpanath:
 
 ## 💼 Experience
 
-### 🏢 Nokia Solutions & Networks
-**Software Development Intern · 5G L1 (Physical Layer)** &nbsp;|&nbsp; `Aug 2025 – Jun 2026` &nbsp;|&nbsp; Bengaluru
-
-- Built a near-complete **LLM prototype** (Claude with custom skills) that pulls pending **merge conflicts** between two diverging codebases and finds the related commits, speeding up human-reviewed fixes
-- Extended **C++ PUCCH handling** in a 5G UE simulator to split incoming resources into **balanced batches**, so no single batch overloads the hardware
-- Removed redundant MATLAB test vectors, **cutting binary size by ~40%**, and shipped changes through **Gerrit review and Jenkins CI**
-
-### 🏫 CodeStreams Innovations
-**Full-Stack Developer Intern** &nbsp;|&nbsp; `Aug 2023 – Oct 2023` &nbsp;|&nbsp; Bengaluru
-
-Built a **school management system** used to run day-to-day school operations, covering both web and mobile:
-
-- **Admin portal** in **React and Next.js** for school staff to manage the system from one place
-- **Express backend** with **Firebase** for data storage
-- **Companion mobile app** in **React Native**, so the same system works on phones
+<table align="center">
+  <tr>
+    <td width="38%" align="left"><b>🏢 Nokia Solutions &amp; Networks</b><br/>Software Development Intern, 5G L1<br/><sub>Bengaluru · Aug 2025 – Jun 2026</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/5G%20NR-1e1b4b?style=flat-square" alt="5G NR" />&emsp;&emsp;<img src="https://img.shields.io/badge/L1%20%2F%20PHY-4c1d95?style=flat-square" alt="L1 / PHY" />&emsp;&emsp;<img src="https://img.shields.io/badge/RAN-6d28d9?style=flat-square" alt="RAN" />&emsp;&emsp;<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><img src="https://img.shields.io/badge/MATLAB-e16737?style=flat-square" alt="MATLAB" />&emsp;&emsp;<img src="https://img.shields.io/badge/Gerrit-2e7d32?style=flat-square&logo=gerrit&logoColor=white" alt="Gerrit" />&emsp;&emsp;<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />&emsp;&emsp;<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" /></td>
+  </tr>
+  <tr>
+    <td width="38%" align="left"><b>🏫 CodeStreams Innovations</b><br/>Full-Stack Developer Intern<br/><sub>Bengaluru · Aug 2023 – Oct 2023</sub></td>
+    <td align="center"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React" />&emsp;&emsp;<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />&emsp;&emsp;<img src="https://img.shields.io/badge/Express.js-404D59?style=flat-square&logo=express&logoColor=white" alt="Express.js" /><br/><img src="https://img.shields.io/badge/REST%20API-0f766e?style=flat-square" alt="REST API" />&emsp;&emsp;<img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" />&emsp;&emsp;<img src="https://img.shields.io/badge/React%20Native-0B7285?style=flat-square&logo=react&logoColor=white" alt="React Native" /></td>
+  </tr>
+</table>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🧩 [DevMind](https://github.com/pushpanathDev/DevMind)
-**Ask a codebase anything, and get answers with file and line citations.**
-
-- Code split with **tree-sitter for 14 languages**; embedding + BM25 search, reranked by a **cross-encoder**
-- Correct file in the top 6 for **13 of 15** hand-labelled questions
-- **LangGraph agent** with 5 tools, including a call-graph tracer over **31,640 edges**
-
-`RAG` `LangGraph` `ChromaDB` `FastAPI`
-
-</td>
-<td width="50%" valign="top">
-
-### 🚧 [Road Hazard Detection](https://github.com/pushpanathDev/road-hazard-detection)
-**Real-time pothole & vehicle alerts for visually impaired pedestrians.**
-
-- **YOLO26n** detector running at **~46 FPS** on video, with a 3-of-5-frame alert rule
-- Traced weak results to **noisy labels**, switched datasets: pothole mAP50-95 **0.142 → 0.230**
-- Leakage-free splits grouped by location
-
-`PyTorch` `YOLO26` `OpenCV`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 👁️ [Retinal Disease Classification](https://github.com/pushpanathDev/Retinal-disease-classification)
-**Detects 4 eye conditions from fundus images.**
-
-- **92.9% test accuracy** with EfficientNet-B0 on patient-level splits
-- **Grad-CAM** revealed the model taking a shortcut from camera markers, so I reported it instead of hiding it
-
-`PyTorch` `EfficientNet` `Grad-CAM`
-
-</td>
-<td width="50%" valign="top">
-
-### 💪 [Iron Arc](https://github.com/pushpanathDev/Iron_Arc-app)
-**An Android strength-training app built for speed at the gym.**
-
-- Fast workout logging, **AI-generated training plans**, analytics and **monthly reports**
-- Full stack: mobile app, REST API, auth and database
-
-`React Native` `Express` `PostgreSQL` `Firebase Auth`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 📊 [Query Sheet](https://github.com/pushpanathDev/QuerySheet)
-**Talk to your spreadsheets: no formulas, no filters.**
-
-- Ask questions about business spreadsheet data in **plain English**
-- An LLM reads the data and answers with **clear, AI-generated insights**
-- Built for people who need answers from their data but don't write formulas
-
-`LLM` `JavaScript`
-
-</td>
-<td width="50%" valign="top">
-
-### 🏘️ Village Issue Reporting System
-**Up next: rebuilding my IEEE paper's system end to end.**
-
-- Villagers report local issues; AI routes them to the right department
-- Planned as a fully deployed app
-
-`Coming soon`
-
-</td>
-</tr>
+<table align="center">
+  <tr>
+    <td align="center">🧩</td>
+    <td><a href="https://github.com/pushpanathDev/DevMind"><b>DevMind</b></a></td>
+    <td>Ask any question about a codebase and get answers grounded in the code, with exact file &amp; line citations. Hybrid search, reranking and an agent that traces call graphs.</td>
+  </tr>
+  <tr>
+    <td align="center">🚧</td>
+    <td><a href="https://github.com/pushpanathDev/road-hazard-detection"><b>Road Hazard Detection</b></a></td>
+    <td>Real-time pothole &amp; vehicle alerts for visually impaired pedestrians. A YOLO26 detector running at ~46 FPS on real road video.</td>
+  </tr>
+  <tr>
+    <td align="center">👁️</td>
+    <td><a href="https://github.com/pushpanathDev/Retinal-disease-classification"><b>Retinal Disease Classification</b></a></td>
+    <td>Spots cataract, glaucoma and diabetic retinopathy in eye scans with 92.9% accuracy, and shows exactly where the model is looking with Grad-CAM.</td>
+  </tr>
+  <tr>
+    <td align="center">💪</td>
+    <td><a href="https://github.com/pushpanathDev/Iron_Arc-app"><b>Iron Arc</b></a></td>
+    <td>A strength-training app built for the gym floor: log sets in seconds, track every lift over time, and get personalised training plans and monthly progress reports.</td>
+  </tr>
+  <tr>
+    <td align="center">📊</td>
+    <td><a href="https://github.com/pushpanathDev/QuerySheet"><b>Query Sheet</b></a></td>
+    <td>Turn spreadsheets into answers. Ask business questions in plain English and get clear insights back, with no formulas, pivots or filters.</td>
+  </tr>
 </table>
 
 ---
