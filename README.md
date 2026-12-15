@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=160&section=header&text=Pushpanath%20M%20R&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%C2%B7%20Applied%20AI&descSize=18&descAlignY=62" width="100%" alt="Pushpanath M R" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=160&section=header&text=Pushpanath%20M%20R&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Applied%20AI%20Engineer&descSize=18&descAlignY=62" width="100%" alt="Pushpanath M R" />
 
 <p align="center">
   <a href="https://pushpanath.dev"><img src="https://img.shields.io/badge/pushpanath.dev-7c3aed?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZD0iTTggNiAyIDEybDYgNk0xNiA2bDYgNi02IDZNMTQgMy41IDEwIDIwLjUiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjwvc3ZnPg%3D%3D" alt="Portfolio" /></a>&nbsp;
@@ -12,12 +12,12 @@
 ```python
 class Pushpanath:
     def __init__(self):
-        self.role       = "Software Engineer · Applied AI"
+        self.role       = "Applied AI Engineer"
         self.education  = "MTech Integrated Software Engineering @ VIT Chennai (2026)"
         self.experience = ["Software Development Intern, 5G L1 @ Nokia",
                            "Full-Stack Developer Intern @ CodeStreams"]
         self.builds     = ["Full-stack web & mobile apps", "ML models", "RAG systems"]
-        self.status     = "Open to full-time Software / AI Engineering roles"
+        self.status     = "Open to full-time Applied AI / Software Engineering roles"
 
     def say_hi(self):
         print("Building tech that actually matters. Let's ship something cool.")
@@ -30,7 +30,7 @@ class Pushpanath:
 <table align="center">
   <tr>
     <td width="38%" align="left"><b>🏢 Nokia Solutions &amp; Networks</b><br/>Software Development Intern, 5G L1<br/><sub>Bengaluru · Aug 2025 – Jun 2026</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/5G%20NR-1e1b4b?style=flat-square" alt="5G NR" />&emsp;&emsp;<img src="https://img.shields.io/badge/L1%20%2F%20PHY-4c1d95?style=flat-square" alt="L1 / PHY" />&emsp;&emsp;<img src="https://img.shields.io/badge/RAN-6d28d9?style=flat-square" alt="RAN" />&emsp;&emsp;<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><img src="https://img.shields.io/badge/MATLAB-e16737?style=flat-square" alt="MATLAB" />&emsp;&emsp;<img src="https://img.shields.io/badge/Gerrit-2e7d32?style=flat-square&logo=gerrit&logoColor=white" alt="Gerrit" />&emsp;&emsp;<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" />&emsp;&emsp;<img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude" /></td>
+    <td align="center"><img src="https://img.shields.io/badge/5G%20NR-1e1b4b?style=flat-square" alt="5G NR" />&emsp;&emsp;<img src="https://img.shields.io/badge/L1%20%2F%20PHY-4c1d95?style=flat-square" alt="L1 / PHY" />&emsp;&emsp;<img src="https://img.shields.io/badge/RAN-6d28d9?style=flat-square" alt="RAN" />&emsp;&emsp;<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" /><br/><img src="https://img.shields.io/badge/MATLAB-e16737?style=flat-square" alt="MATLAB" />&emsp;&emsp;<img src="https://img.shields.io/badge/Gerrit-2e7d32?style=flat-square&logo=gerrit&logoColor=white" alt="Gerrit" />&emsp;&emsp;<img src="https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white" alt="Jenkins" /></td>
   </tr>
   <tr>
     <td width="38%" align="left"><b>🏫 CodeStreams Innovations</b><br/>Full-Stack Developer Intern<br/><sub>Bengaluru · Aug 2023 – Oct 2023</sub></td>
@@ -44,9 +44,19 @@ class Pushpanath:
 
 <table align="center">
   <tr>
+    <td align="center">💪</td>
+    <td><a href="https://github.com/pushpanathDev/Iron_Arc-app"><b>Iron Arc</b></a></td>
+    <td>A strength-training app built for the gym floor: log sets in seconds, track every lift over time, and get personalised training plans and monthly progress reports. <a href="https://pushpanathdev.github.io/Iron_Arc-app/">Download the app</a></td>
+  </tr>
+  <tr>
     <td align="center">🧩</td>
     <td><a href="https://github.com/pushpanathDev/DevMind"><b>DevMind</b></a></td>
     <td>Ask any question about a codebase and get answers grounded in the code, with exact file &amp; line citations. Hybrid search, reranking and an agent that traces call graphs.</td>
+  </tr>
+  <tr>
+    <td align="center">🏛️</td>
+    <td><a href="https://kural.pushpanath.dev"><b>Kural</b></a></td>
+    <td>A public grievance redressal platform where residents report civic issues and officers resolve them, backed by an AI engine for complaint handling. Live now, with a public <a href="https://github.com/pushpanathDev/Kural-showcase">showcase repo</a> (the source is private).</td>
   </tr>
   <tr>
     <td align="center">🚧</td>
@@ -57,16 +67,6 @@ class Pushpanath:
     <td align="center">👁️</td>
     <td><a href="https://github.com/pushpanathDev/Retinal-disease-classification"><b>Retinal Disease Classification</b></a></td>
     <td>Spots cataract, glaucoma and diabetic retinopathy in eye scans with 92.9% accuracy, and shows exactly where the model is looking with Grad-CAM.</td>
-  </tr>
-  <tr>
-    <td align="center">💪</td>
-    <td><a href="https://github.com/pushpanathDev/Iron_Arc-app"><b>Iron Arc</b></a></td>
-    <td>A strength-training app built for the gym floor: log sets in seconds, track every lift over time, and get personalised training plans and monthly progress reports.</td>
-  </tr>
-  <tr>
-    <td align="center">📊</td>
-    <td><a href="https://github.com/pushpanathDev/QuerySheet"><b>Query Sheet</b></a></td>
-    <td>Turn spreadsheets into answers. Ask business questions in plain English and get clear insights back, with no formulas, pivots or filters.</td>
   </tr>
 </table>
 
@@ -87,7 +87,7 @@ class Pushpanath:
 ## 🏆 Research & Recognition
 
 - **IEEE, ICIITCEE 2026:** *AI-Driven Query Management and Issue Resolution System for Smart Villages* · [IEEE Xplore](https://ieeexplore.ieee.org/document/11394120)
-- **Patent published (2025):** co-inventor of a smart IoT backpack with GPS tracking, SOS and route alerts, and environmental sensing · App. No. 202541046919 · [View publication](https://drive.google.com/file/d/1dT0kzVcGW3TyhzOrhimKoDgwo0O_oItx/view?usp=sharing)
+- **Patent published (2025):** co-inventor of a smart IoT backpack with GPS tracking, SOS and route alerts, and environmental sensing · App. No. 202541046919 · [View publication](https://drive.google.com/file/d/1xRtm129oo0L1ZOFllYB9RX1lvSX5pi42/view?usp=sharing)
 - **Google Cloud Arcade:** all 4 seasons completed at the top tier, with 70+ skill badges
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1e1b4b&height=90&section=footer" width="100%" alt="" />
